@@ -1,0 +1,65 @@
+{
+  "1701.02303v3": {
+    "title": "A compactification of the moduli space of multiple-spin curves",
+    "authors": [
+      "Emre Can Sert\u00f6z"
+    ],
+    "summary": "We construct a smooth Deligne-Mumford compactification for the moduli space of curves with an m-tuple of spin structures using line bundles on quasi-stable curves as limiting objects, as opposed to line bundles on stacky curves. For all m, we give a combinatorial description of the local structure of the corresponding coarse moduli spaces. We also classify all irreducible and connected components of the resulting moduli spaces of multiple-spin curves.",
+    "pdf_url": "https://arxiv.org/pdf/1701.02303v3",
+    "published": "2017-01-07"
+  },
+  "2011.12605v1": {
+    "title": "Inclusive diffractive heavy quarkonium photoproduction including quark subprocesses",
+    "authors": [
+      "Jiayu Wu",
+      "Yanbing Cai",
+      "Wenchang Xiang"
+    ],
+    "summary": "The inclusive $J/\u03a8$, $\u03a8(2S)$ and $\u03a5(1S)$ direct and resolved photoproduction are investigated by including the quark subprocesses in the framework of non-relativistic quantum chromodynamics (NRQCD). We find that the theoretical total cross section of heavy quarkonium productions are in good agreement with the data available at HERA, once the $\u03b3q$, $qg$ and $qq$ subprocesses in the heavy quark pair productions are taken into account. The inclusive diffractive rapidity and transverse momentum distributions of $J/\u03a8$, $\u03a8(2S)$ and $\u03a5(1S)$ in $pp$, $pPb$ and $PbPb$ collisions at LHC are also studied by our quark improved NRQCD model combined with the resolved pomeron model. We find that the contributions from the quark involved subprocesses can reach to $8\\%$ in the rapidity distribution and $6\\%$ in the transverse momentum distribution. The numerical results show that the contributions from quark involved subprocesses are significant in heavy quarkonium photoprodution.",
+    "pdf_url": "https://arxiv.org/pdf/2011.12605v1",
+    "published": "2020-11-25"
+  },
+  "2107.10804v2": {
+    "title": "Active Learning in Incomplete Label Multiple Instance Multiple Label Learning",
+    "authors": [
+      "Tam Nguyen",
+      "Raviv Raich"
+    ],
+    "summary": "In multiple instance multiple label learning, each sample, a bag, consists of multiple instances. To alleviate labeling complexity, each sample is associated with a set of bag-level labels leaving instances within the bag unlabeled. This setting is more convenient and natural for representing complicated objects, which have multiple semantic meanings. Compared to single instance labeling, this approach allows for labeling larger datasets at an equivalent labeling cost. However, for sufficiently large datasets, labeling all bags may become prohibitively costly. Active learning uses an iterative labeling and retraining approach aiming to provide reasonable classification performance using a small number of labeled samples. To our knowledge, only a few works in the area of active learning in the MIML setting are available. These approaches can provide practical solutions to reduce labeling cost but their efficacy remains unclear. In this paper, we propose a novel bag-class pair based approach for active learning in the MIML setting. Due to the partial availability of bag-level labels, we focus on the incomplete-label MIML setting for the proposed active learning approach. Our approach is based on a discriminative graphical model with efficient and exact inference. For the query process, we adapt active learning criteria to the novel bag-class pair selection strategy. Additionally, we introduce an online stochastic gradient descent algorithm to provide an efficient model update after each query. Numerical experiments on benchmark datasets illustrate the robustness of the proposed approach.",
+    "pdf_url": "https://arxiv.org/pdf/2107.10804v2",
+    "published": "2021-07-22"
+  },
+  "2503.23666v2": {
+    "title": "Joint Replenishment Strategy for Multiple Satellite Constellations with Shared Launch Opportunities",
+    "authors": [
+      "Jaewoo Kim",
+      "Taehyun Sung",
+      "Woonam Hwang",
+      "Jaemyung Ahn"
+    ],
+    "summary": "This paper proposes a novel replenishment strategy that can jointly support multiple satellite constellations. In this approach, multiple constellations share launch opportunities and parking orbits to address the operational satellite failures and ensure the desired service level of the constellations. We develop an inventory management model based on parametric replenishment policies, considering the launch vehicle's capacity and the shipping size of satellites. Based on this model, we introduce two decision-making scenarios and propose their corresponding solution frameworks. We conduct two case studies to provide valuable insights into the proposed strategy and demonstrate its applicability to supply chain management for maintaining multiple satellite constellations.",
+    "pdf_url": "https://arxiv.org/pdf/2503.23666v2",
+    "published": "2025-03-31"
+  },
+  "hep-ph/9312299v1": {
+    "title": "Cumulant to Factorial Moment Ratio and Multiplicity Distributions",
+    "authors": [
+      "G. Gianini",
+      "I. M. Dremin",
+      "V. A. Nechitailo",
+      "B. B. Levchenko",
+      "V. Arena",
+      "G. Boca",
+      "S. Malvezzi",
+      "M. Merlo",
+      "S. P. Ratti",
+      "C. Riccardi",
+      "G. Salvadori",
+      "L. Viola",
+      "P. Vitulo"
+    ],
+    "summary": "The ratio of cumulant to factorial moments of multiplicity distribu- tions has been calculated for e+e- and hh data in a wide range of energies. As a function of the rank it exhibits a regular behaviour with a steep descent and two negative minima. This behaviour is not accounted for by NBD, that leads to a monotonically decreasing positive-defined ratio. A rough comparison with QCD predictions is done: data cannot be accounted for by LLA nor by DLA; only some next-to-next to leading predictions are in qualitative agreement with them. Such features being appropriate for hard processes and high energies, it is a surpri- se to find them not only in e+e- annihilation, but also in soft hh collisions.",
+    "pdf_url": "https://arxiv.org/pdf/hep-ph/9312299v1",
+    "published": "1993-12-16"
+  }
+}
